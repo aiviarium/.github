@@ -37,6 +37,7 @@ do. This table lists them, ordered deep, shadow, base, highlight.
 | Crow | `#353564` `#5D5DB0` `#8F8FFA` `#C0C0FF` | `#29295F` `#383893` `#4A4AC8` `#A9A9F2` |
 | Heron | `#204E68` `#327FA9` `#4FB6F2` `#A4DAFA` | `#123D55` `#125779` `#0B6FA8` `#8BC9EA` |
 | Sparrow | `#495720` `#7B952E` `#B5D94C` `#DDEC9C` | `#34451A` `#486114` `#5B7A0E` `#BAD884` |
+| Parrot | `#782D38` `#C8424A` `#FF6369` `#FFB0B3` | `#692630` `#AC2E36` `#D1343B` `#F19499` |
 
 The eye is `#18181B` with a glint of `#EDEDEF` in both themes.
 

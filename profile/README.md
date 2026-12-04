@@ -16,6 +16,10 @@ Tools for managing modern development workflows and modular software.
     <td>The app and the app framework on Sparrow. It holds the UI kit and the desktop apps, and draws the UI for systems such as Rookery.<br><img src="https://aiviarium-badges.helight.workers.dev/crow/badge/state-in%20development-x" alt="in development" height="22"></td>
   </tr>
   <tr>
+    <td width="230"><a href="https://github.com/aiviarium/parrot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aiviarium/.github/main/brand/lockups/lockup-parrot-text.svg"><img src="https://raw.githubusercontent.com/aiviarium/.github/main/brand/lockups/lockup-parrot-text-light.svg" alt="Parrot" height="34"></picture></a></td>
+    <td>Coding agents as Sparrow services. It runs the agent CLIs on the machine where the code is and serves their sessions on a hub, and Crow draws them.<br><img src="https://aiviarium-badges.helight.workers.dev/parrot/badge/state-in%20development-x" alt="in development" height="22"></td>
+  </tr>
+  <tr>
     <td width="230"><a href="https://github.com/aiviarium/heron"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aiviarium/.github/main/brand/lockups/lockup-heron-text.svg"><img src="https://raw.githubusercontent.com/aiviarium/.github/main/brand/lockups/lockup-heron-text-light.svg" alt="Heron" height="34"></picture></a></td>
     <td>A language for writing down what a system does, and the tool that checks it, runs its tasks and builds its docs.<br><img src="https://aiviarium-badges.helight.workers.dev/heron/github/v/release/aiviarium/heron" alt="release" height="22"> <img src="https://aiviarium-badges.helight.workers.dev/heron/badge/state-in%20development-x" alt="in development" height="22"></td>
   </tr>
